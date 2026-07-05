@@ -6,7 +6,10 @@ using System.Threading.Tasks;
 
 namespace Demo1
 {
-    internal class Program
+    /// <summary>
+    /// Main class of the program that contains the entry point of the application.
+    /// </summary>
+    public class Program
     {
         static void Main(string[] args)
         {
